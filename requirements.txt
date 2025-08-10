@@ -1,0 +1,4 @@
+# Arduino Libraries Required
+
+LiquidCrystal_I2C
+Wire
